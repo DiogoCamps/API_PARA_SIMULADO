@@ -1,0 +1,104 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f4f4f9;
+    padding: 20px;
+}
+
+.App {
+    max-width: 800px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    color: #3f51b5;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+h2 {
+    color: #333;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+    margin-top: 30px;
+}
+
+.form-cadastro input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.form-cadastro button {
+    padding: 10px 15px;
+    margin-right: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.form-cadastro button[type="submit"] {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.form-cadastro button[type="submit"]:hover {
+    background-color: #45a049;
+}
+
+.form-cadastro button[type="button"] {
+    background-color: #ff9800;
+    color: white;
+}
+
+.form-cadastro button[type="button"]:hover {
+    background-color: #e68900;
+}
+
+.lista-professores {
+    list-style: none;
+    padding: 0;
+}
+
+.lista-professores li {
+    background: #f9f9f9;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 5px solid #3f51b5;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.lista-professores li .acoes button {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 8px;
+    transition: background-color 0.3s;
+}
+
+.lista-professores li .acoes button:hover {
+    background-color: #e0e0e0;
+}
+
+.lista-professores li .acoes .delete-btn {
+    background-color: #f44336;
+    color: white;
+    border: none;
+}
+
+.lista-professores li .acoes .delete-btn:hover {
+    background-color: #d32f2f;
+}
